@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Guide App - Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="inner">
+    <div class="brand">Travel <span>Guide</span></div>
+    <nav>
+      <a href="home.html">Search</a>
+      <a href="admin.html" class="active">Admin</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Admin panel</h1>
+  <p class="lead">Manage the destination catalogue and the user accounts.</p>
+
+  <section class="section">
+    <div class="card">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:14px">
+        <h2 style="margin:0">Destinations</h2>
+        <button class="btn small" style="margin-left:auto" type="button">Add destination</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th><th>Name</th><th>Country</th><th>Category</th><th>Price</th><th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td><td>Paris</td><td>France</td><td>City</td><td>1200</td>
+            <td><button class="btn small secondary" type="button">Edit</button>
+                <button class="btn small danger" type="button">Delete</button></td>
+          </tr>
+          <tr>
+            <td>2</td><td>Rome</td><td>Italy</td><td>Culture</td><td>1100</td>
+            <td><button class="btn small secondary" type="button">Edit</button>
+                <button class="btn small danger" type="button">Delete</button></td>
+          </tr>
+          <tr>
+            <td>3</td><td>Tokyo</td><td>Japan</td><td>City</td><td>1600</td>
+            <td><button class="btn small secondary" type="button">Edit</button>
+                <button class="btn small danger" type="button">Delete</button></td>
+          </tr>
+          <tr>
+            <td>4</td><td>Cairo</td><td>Egypt</td><td>Culture</td><td>700</td>
+            <td><button class="btn small secondary" type="button">Edit</button>
+                <button class="btn small danger" type="button">Delete</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="card">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:14px">
+        <h2 style="margin:0">Users</h2>
+        <button class="btn small" style="margin-left:auto" type="button">Add user</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Name</th><th>Email</th><th>Role</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td><td>Ahmed Sarhan</td><td>ahmed@example.com</td><td>Traveller</td>
+            <td><button class="btn small secondary" type="button">Edit</button>
+                <button class="btn small danger" type="button">Delete</button></td>
+          </tr>
+          <tr>
+            <td>2</td><td>Sara Ali</td><td>sara@example.com</td><td>Admin</td>
+            <td><button class="btn small secondary" type="button">Edit</button>
+                <button class="btn small danger" type="button">Delete</button></td>
+          </tr>
+          <tr>
+            <td>3</td><td>Omar Hassan</td><td>omar@example.com</td><td>Traveller</td>
+            <td><button class="btn small secondary" type="button">Edit</button>
+                <button class="btn small danger" type="button">Delete</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">Travel Guide App - Software Engineering I project</footer>
+
+</body>
+</html>

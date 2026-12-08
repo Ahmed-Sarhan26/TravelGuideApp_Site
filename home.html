@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Guide App - Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="inner">
+    <div class="brand">Travel <span>Guide</span></div>
+    <nav>
+      <a href="home.html" class="active">Search</a>
+      <a href="admin.html">Admin</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Find your next destination</h1>
+  <p class="lead">Search by name, then filter the results by country, category and price.</p>
+
+  <form class="searchbar" action="home.html" method="get">
+    <input type="text" name="q" placeholder="Search a destination, for example Paris">
+    <button class="btn" type="submit">Search</button>
+  </form>
+
+  <div class="filters">
+    <select name="country">
+      <option>All countries</option>
+      <option>France</option>
+      <option>Italy</option>
+      <option>Japan</option>
+      <option>Egypt</option>
+      <option>Spain</option>
+      <option>Turkey</option>
+    </select>
+    <select name="category">
+      <option>All categories</option>
+      <option>City</option>
+      <option>Beach</option>
+      <option>Culture</option>
+    </select>
+    <select name="price">
+      <option>Any price</option>
+      <option>Under 1000</option>
+      <option>1000 to 1500</option>
+      <option>Above 1500</option>
+    </select>
+    <select name="sort">
+      <option>Sort by price</option>
+      <option>Sort by rating</option>
+    </select>
+  </div>
+
+  <div class="grid">
+
+    <article class="dest">
+      <div class="thumb"></div>
+      <div class="body">
+        <h3>Paris</h3>
+        <div class="meta">France - City - 4.8 rating</div>
+        <div class="price">1200 EGP / night</div>
+        <a class="btn secondary small" href="details.html">View details</a>
+      </div>
+    </article>
+
+    <article class="dest">
+      <div class="thumb t2"></div>
+      <div class="body">
+        <h3>Rome</h3>
+        <div class="meta">Italy - Culture - 4.7 rating</div>
+        <div class="price">1100 EGP / night</div>
+        <a class="btn secondary small" href="details.html">View details</a>
+      </div>
+    </article>
+
+    <article class="dest">
+      <div class="thumb t3"></div>
+      <div class="body">
+        <h3>Tokyo</h3>
+        <div class="meta">Japan - City - 4.9 rating</div>
+        <div class="price">1600 EGP / night</div>
+        <a class="btn secondary small" href="details.html">View details</a>
+      </div>
+    </article>
+
+    <article class="dest">
+      <div class="thumb t4"></div>
+      <div class="body">
+        <h3>Cairo</h3>
+        <div class="meta">Egypt - Culture - 4.6 rating</div>
+        <div class="price">700 EGP / night</div>
+        <a class="btn secondary small" href="details.html">View details</a>
+      </div>
+    </article>
+
+    <article class="dest">
+      <div class="thumb t5"></div>
+      <div class="body">
+        <h3>Barcelona</h3>
+        <div class="meta">Spain - Beach - 4.7 rating</div>
+        <div class="price">1300 EGP / night</div>
+        <a class="btn secondary small" href="details.html">View details</a>
+      </div>
+    </article>
+
+    <article class="dest">
+      <div class="thumb t6"></div>
+      <div class="body">
+        <h3>Istanbul</h3>
+        <div class="meta">Turkey - Culture - 4.5 rating</div>
+        <div class="price">900 EGP / night</div>
+        <a class="btn secondary small" href="details.html">View details</a>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer class="footer">Travel Guide App - Software Engineering I project</footer>
+
+</body>
+</html>

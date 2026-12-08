@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Guide App - Paris</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="inner">
+    <div class="brand">Travel <span>Guide</span></div>
+    <nav>
+      <a href="home.html">Search</a>
+      <a href="admin.html">Admin</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="muted" style="margin-bottom:14px"><a href="home.html">Back to results</a></p>
+
+  <div class="hero"></div>
+
+  <div class="two-col">
+
+    <section>
+      <h1>Paris, France</h1>
+      <p class="lead">City - 4.8 rating - from 1200 EGP per night</p>
+
+      <div class="card">
+        <h2>About this destination</h2>
+        <p>Paris is the capital of France and one of the most visited cities in the world.
+           The package includes a hotel near the city centre, a daily breakfast and a guided
+           walking tour of the old districts.</p>
+
+        <h2 style="margin-top:22px">What is included</h2>
+        <ul class="list">
+          <li>Hotel room for the selected number of nights</li>
+          <li>Guided tour with an English speaking guide</li>
+          <li>Airport transfer on arrival and departure</li>
+          <li>Free cancellation up to 48 hours before the start date</li>
+        </ul>
+      </div>
+    </section>
+
+    <aside>
+      <div class="card">
+        <h2>Request a trip plan</h2>
+
+        <form action="details.html" method="get">
+          <div class="field">
+            <label for="start">Start date</label>
+            <input type="date" id="start" name="start" value="2027-01-10">
+          </div>
+          <div class="field">
+            <label for="end">End date</label>
+            <input type="date" id="end" name="end" value="2027-01-18">
+          </div>
+          <div class="field">
+            <label for="travellers">Travellers</label>
+            <select id="travellers" name="travellers">
+              <option>1 adult</option>
+              <option selected>2 adults</option>
+              <option>2 adults, 1 child</option>
+            </select>
+          </div>
+
+          <p style="margin:0 0 14px">
+            <span class="badge ok">Guide available</span>
+          </p>
+
+          <button class="btn block" type="submit">Confirm and save trip</button>
+        </form>
+
+        <div class="note">
+          The trip is saved to your account after you confirm, and it appears in your trips list.
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<footer class="footer">Travel Guide App - Software Engineering I project</footer>
+
+</body>
+</html>
